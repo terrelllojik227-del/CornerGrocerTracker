@@ -10,7 +10,7 @@ One thing I did well in this project was structuring the program using a class. 
 
 ## Where I Could Improve
 
-One area I could improve is optimizing how data is displayed and stored. For example, I could preserve the original capitalization of items instead of converting everything to lowercase. I could also improve efficiency by reducing repeated processing or adding more advanced data handling techniques. These changes would make the program more polished and flexible.
+One area I could improve is optimizing how data is displayed and stored. For example, I could preserve the original capitalization of items instead of converting everything to lowercase. I could also improve efficiency by reducing repeated processing or adding more advanced data handling techniques. This just makes the program work better overall and a little easier to use.
 
 ## Most Challenging Part
 
